@@ -1,33 +1,79 @@
-# Hi, I'm Dias Sekenov
+Hi, I’m Dias Sekenov
 
-I am a FullStack Developer based in Karaganda, Kazakhstan. I focus on backend development, building web applications, and creating server solutions.
+Founder and Developer from Karaganda, Kazakhstan.
 
-## Journey
+I build software products with a strong focus on backend systems, web applications, automation, and AI-powered solutions.
 
-- **Background:** I started programming in the 4th grade by developing custom plugins for Minecraft servers. Over time, I transitioned into FullStack development, but I still continue to build high-performance custom Minecraft plugins and server cores on demand.
-- **Current Focus:** Currently studying and actively developing my main project — **Reaply**. My primary goal is to grow as a developer, gain commercial experience, and improve my technical skills.
+About Me
 
----
+My journey in software development began in elementary school, when I started creating custom plugins for Minecraft servers. What initially started as curiosity quickly turned into a long-term passion for building systems, solving technical problems, and creating products people can use.
 
-## Tech Stack & Tools
+Over time, I expanded from game server development into full-stack web applications, backend engineering, and AI integrations. Today, my primary focus is developing products that combine modern software engineering with large language models and business automation.
 
-- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React
-- **Backend & Frameworks:** Node.js, Python, FastAPI
-- **Databases & DevOps:** PostgreSQL, Docker
+Alongside product development, I actively explore freelance opportunities, work on independent projects, and continuously improve my technical skills through hands-on experience.
 
----
+What I’m Working On
 
-## Projects
+Reaply
 
-### **Reaply**
-A web application currently under active development. 
-- **Live Demo:** https://reaply.vercel.app
+Reaply is a B2B SaaS platform designed to help businesses automate customer communication and lead management.
 
-*Personal portfolio website:* https://sekenov.vercel.app
+The platform uses AI to handle customer inquiries, capture leads, and maintain consistent communication across multiple channels, helping businesses reduce response times and avoid missed opportunities.
 
----
+Core integrations
 
-## Contact
+* Telegram
+* WhatsApp
+* Instagram
 
-- **Telegram:** @nothinginsideu
-- **Email:** sekenov10@gmail.com
+AI providers
+
+* OpenAI GPT-4.1
+* Google Gemini
+* Groq
+
+Website:
+https://reaply.vercel.app
+
+Tech Stack
+
+Frontend
+
+* React
+* TypeScript
+* JavaScript
+* HTML
+* CSS
+
+Backend
+
+* Node.js
+* Python
+* FastAPI
+
+Database & Infrastructure
+
+* PostgreSQL
+* Docker
+
+AI & Automation
+
+* OpenAI API
+* Google Gemini API
+* Groq API
+
+Current Goals
+
+* Building Reaply into a production-ready SaaS product
+* Expanding my experience in software architecture and backend engineering
+* Working with real clients and commercial projects
+* Creating scalable AI-powered solutions
+
+Contact
+
+Telegram: @nothinginsideu
+
+Email: sekenov10@gmail.com
+
+Portfolio:
+https://sekenov.vercel.app
